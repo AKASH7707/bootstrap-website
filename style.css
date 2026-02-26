@@ -1,0 +1,70 @@
+*{    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* nav */
+
+nav img{
+    width:60px;
+}
+
+#navLogo{
+    color: #a109ff;
+}
+
+/* Home */
+
+#home h1{
+    font-size: 60px;
+    font-weight: 750;
+}
+
+#home img{
+    width: 200px;
+}
+
+#home button{
+    background-color: #7009ff;
+    color: white;
+}
+
+/* About */
+
+#aboutContent{
+    font-size: 25px;
+    text-align: justify;
+}
+
+/* cdn */
+
+#cdnContainer{
+    font-size: 20px;
+    font-weight: 300;
+}
+
+#cdn p{
+    text-align: justify;
+}
+
+#cdn i{
+    font-size: 50px;
+}
+
+
+footer img{
+    width: 40px;
+}
+
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7009ff; 
+    border-radius: 20px;
+}
